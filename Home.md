@@ -7,6 +7,8 @@ This head was designed to compliment Anthony Web's Pick and Place linear rail fr
 
 The reason why I created this head was because I didn't want to spend $300 USD on the Robotdigg one, and I was not excited about its spring return for the two Z axis.
 
+Check out the other pages for more information.
+
 
 
 
