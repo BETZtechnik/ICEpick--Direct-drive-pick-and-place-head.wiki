@@ -1,0 +1,1 @@
+If you have a change in mind, please submit it using a pull request or issues through Git-hub (not sure which of those would be better yet, we will play it by ear). I can then add them to the main design.
