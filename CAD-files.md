@@ -16,6 +16,8 @@ Well, lets get down to it. Here are the links you can use to download the latest
 # REVISION 1:
 
 *****************************************************************
-## Head Assembly MODIFIED TO 6MM (NOT VERIFIED, File issue if you detect any errors):
-[http://a360.co/2g5Brja](http://a360.co/2g5Brja)
+## New design here:
+[http://a360.co/2gCUnZz)
+
+NOTE: THE DESIGN IS NOW FULLY PARAMETRIC. Modify > Change Parameters will allow you to adjust the model to fit the thickness of material you wish to build it from. This not only adjusts the distance of the extrusion commands, but also many sketch features (offsets, hole distance to edges, etc.) so depending on your computer the change may take a little bit of time to compute.
 
