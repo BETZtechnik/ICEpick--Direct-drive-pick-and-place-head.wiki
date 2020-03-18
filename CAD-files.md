@@ -3,7 +3,7 @@ Well, lets get down to it. Here are the links you can use to download the latest
 # ORIGINAL HEAD DESIGN:
 ******************************************************************
 
-![](https://drive.google.com/uc?export=download&id=1dLyilbJ1vG-e9hwSuuCopeJDTNktZe5k)
+<a href="https://imgur.com/bPty8rH"><img src="https://i.imgur.com/bPty8rH.png" title="source: imgur.com" /></a>
 
 ### Drawing:
 http://a360.co/1pcXVkM
@@ -17,7 +17,7 @@ http://a360.co/29R8Nzf
 
 *****************************************************************
 
-![](https://drive.google.com/uc?export=download&id=1aaRdJBRfsSRTLndPA1OjogUP6pzBNJkH)
+<a href="https://imgur.com/s4Jj6vo"><img src="https://i.imgur.com/s4Jj6vo.png" title="source: imgur.com" /></a>
 
 http://a360.co/2gCUnZz
 
@@ -44,7 +44,7 @@ Info or purchase here: https://www.betztechnik.ca/store/p34/Pick_and_Place_head_
 
 *****************************************************************
 
-![](https://drive.google.com/uc?export=download&id=1oyQ8PpRZ7hjxq4ddPt5bnmNd14wz3gpH)
+<a href="https://imgur.com/gFcAK2p"><img src="https://i.imgur.com/gFcAK2p.png" title="source: imgur.com" /></a>
 
 http://a360.co/1UJXUzY
 
