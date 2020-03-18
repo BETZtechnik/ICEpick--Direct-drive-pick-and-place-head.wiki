@@ -29,7 +29,8 @@ This design shows a roller thrust bearing between the Z stepper and the main hea
 *****************************************************************
 http://a360.co/2gCUnZz
 
-![](https://doc-0k-a0-docs.googleusercontent.com/docs/securesc/i7gcc7cq9dqd3ve31omofop7ul9ihrer/fhivuj8c5fe4d1a5jot53ro9ub7ke43r/1584546075000/14031159980123573111/14031159980123573111/1GIUzTb6mxqYT2pe7hAJot0rfOw7vSJpD?e=view&authuser=0&nonce=hfg3dts9s5rvq&user=14031159980123573111&hash=kmdo6f2nrc2icjpjfsaf3kd11vj1l7i7)
+![](http://drive.google.com/uc?export=view&id=https://doc-0k-a0-docs.googleusercontent.com/docs/securesc/i7gcc7cq9dqd3ve31omofop7ul9ihrer/fiolhltvu1gangm47n6srfrutsmr91r3/1584546225000/14031159980123573111/14031159980123573111/1GIUzTb6mxqYT2pe7hAJot0rfOw7vSJpD?e=view&authuser=0)
+
 
 http://drive.google.com/uc?export=view&id=1GIUzTb6mxqYT2pe7hAJot0rfOw7vSJpD
 
