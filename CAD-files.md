@@ -2,6 +2,9 @@ Well, lets get down to it. Here are the links you can use to download the latest
 
 # ORIGINAL:
 ******************************************************************
+
+![](https://drive.google.com/uc?export=download&id=1dLyilbJ1vG-e9hwSuuCopeJDTNktZe5k)
+
 ## Drawing:
 http://a360.co/1pcXVkM
 
@@ -16,6 +19,9 @@ http://a360.co/1UJXUzY
 # REVISION 1:
 
 *****************************************************************
+
+![](https://drive.google.com/uc?export=download&id=1aaRdJBRfsSRTLndPA1OjogUP6pzBNJkH)
+
 http://a360.co/2gCUnZz
 
 NOTE: THE DESIGN IS NOW FULLY PARAMETRIC. [Modify > Change Parameters] will allow you to adjust the model to fit the thickness of material you wish to build it from. Use the "stk" expression (default is 6.35mm). This not only adjusts the distance of the extrusion commands, but also many sketch features (offsets, hole distance to edges, etc.) so depending on your computer the change may take a little bit of time to compute.
@@ -27,9 +33,10 @@ This design shows a roller thrust bearing between the Z stepper and the main hea
 # TYPE II:
 
 *****************************************************************
-http://a360.co/2gCUnZz
 
 ![](https://drive.google.com/uc?export=download&id=1sSoCHqBMRjhGugPrqL8iK8XagmGK71Nq)
+
+http://a360.co/2gCUnZz
 
 Newest compact head design! 
 Info or purchase here: https://www.betztechnik.ca/store/p34/Pick_and_Place_head_-_dual_nozzle_-_OpenPnP_compatible.html
