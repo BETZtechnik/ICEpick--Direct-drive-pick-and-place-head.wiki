@@ -11,16 +11,12 @@ Well, lets get down to it. Here are the links you can use to download the latest
 ## Complete Assembly:
 [http://a360.co/1UJXUzY](http://a360.co/1UJXUzY)
 
-![](https://doc-0k-a0-docs.googleusercontent.com/docs/securesc/i7gcc7cq9dqd3ve31omofop7ul9ihrer/4q34gcle0nqf55eh0pgr8a0nebm624rf/1584545325000/14031159980123573111/14031159980123573111/1dLyilbJ1vG-e9hwSuuCopeJDTNktZe5k?e=view&authuser=0)
-
 *****************************************************************
 
 # REVISION 1:
 
 *****************************************************************
 http://a360.co/2gCUnZz
-
-![](https://doc-0g-a0-docs.googleusercontent.com/docs/securesc/i7gcc7cq9dqd3ve31omofop7ul9ihrer/3ltu6a6320ijh0jkkmtj2e8u78uegkbh/1584545250000/14031159980123573111/14031159980123573111/1aaRdJBRfsSRTLndPA1OjogUP6pzBNJkH?e=view&authuser=0)
 
 NOTE: THE DESIGN IS NOW FULLY PARAMETRIC. [Modify > Change Parameters] will allow you to adjust the model to fit the thickness of material you wish to build it from. Use the "stk" expression (default is 6.35mm). This not only adjusts the distance of the extrusion commands, but also many sketch features (offsets, hole distance to edges, etc.) so depending on your computer the change may take a little bit of time to compute.
 
