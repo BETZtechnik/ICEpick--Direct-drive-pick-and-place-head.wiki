@@ -1,6 +1,6 @@
 Well, lets get down to it. Here are the links you can use to download the latest models and drawings!
 
-# ORIGINAL:
+# ORIGINAL HEAD DESIGN:
 ******************************************************************
 
 ![](https://drive.google.com/uc?export=download&id=1dLyilbJ1vG-e9hwSuuCopeJDTNktZe5k)
@@ -13,7 +13,7 @@ http://a360.co/29R8Nzf
 
 *****************************************************************
 
-# REVISION 1:
+# REVISION 1 TO HEAD DESIGN:
 
 *****************************************************************
 
@@ -27,7 +27,7 @@ This design shows a roller thrust bearing between the Z stepper and the main hea
 
 *****************************************************************
 
-# TYPE II:
+# TYPE II HEAD DESIGN [CURRENT VERSION]:
 
 *****************************************************************
 
