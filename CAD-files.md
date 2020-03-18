@@ -11,9 +11,6 @@ http://a360.co/1pcXVkM
 ## Head Assembly:
 http://a360.co/29R8Nzf
 
-## Complete Assembly:
-http://a360.co/1UJXUzY
-
 *****************************************************************
 
 # REVISION 1:
@@ -40,3 +37,15 @@ http://a360.co/2gCUnZz
 
 Newest compact head design! 
 Info or purchase here: https://www.betztechnik.ca/store/p34/Pick_and_Place_head_-_dual_nozzle_-_OpenPnP_compatible.html
+
+*****************************************************************
+
+# COMPLETE MACHINE ASSEMBLY:
+
+*****************************************************************
+
+![](https://drive.google.com/uc?export=download&id=1oyQ8PpRZ7hjxq4ddPt5bnmNd14wz3gpH)
+
+http://a360.co/1UJXUzY
+
+A 600mm x 600mm reference design and also a fully parametric design that is in progress (just pick desired X and Y (and other) dimensions in parameters and the model rebuilds. 
