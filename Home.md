@@ -24,7 +24,7 @@ Under the following terms:
 
 # Commercial Use
 
-Contact me at betztechnik@gmail.com.
+Contact me at betztechnik@gmail.com. Commercial use means building and **selling** the products I have designed. If you make one for yourself, you may use it to make money for your own business. 
 
 Check out the other pages for more information.
 
