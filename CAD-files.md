@@ -5,10 +5,10 @@ Well, lets get down to it. Here are the links you can use to download the latest
 
 ![](https://drive.google.com/uc?export=download&id=1dLyilbJ1vG-e9hwSuuCopeJDTNktZe5k)
 
-## Drawing:
+### Drawing:
 http://a360.co/1pcXVkM
 
-## Head Assembly:
+### Head Assembly:
 http://a360.co/29R8Nzf
 
 *****************************************************************
