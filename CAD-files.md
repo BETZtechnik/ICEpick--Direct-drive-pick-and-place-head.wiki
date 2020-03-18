@@ -33,7 +33,7 @@ This design shows a roller thrust bearing between the Z stepper and the main hea
 
 ![](https://drive.google.com/uc?export=download&id=1sSoCHqBMRjhGugPrqL8iK8XagmGK71Nq)
 
-http://a360.co/2gCUnZz
+https://a360.co/38YZ0Uu
 
 Newest compact head design! 
 Info or purchase here: https://www.betztechnik.ca/store/p34/Pick_and_Place_head_-_dual_nozzle_-_OpenPnP_compatible.html
